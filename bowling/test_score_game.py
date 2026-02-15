@@ -1,5 +1,3 @@
-import pytest
-
 from score_game import score_frame
 
 
@@ -17,3 +15,18 @@ def test_open_frame():
 
 def test_spare():
     assert 13 == score_frame(5, 5, [3])
+
+def test_spare_and_gutter():
+    assert 10 == score_frame(2, 8, [None])
+
+def test_strike_gutter_gutter():
+    assert 10 == score_frame(1, 9, [None, None])
+
+def test_strike_4_gutter():
+    assert 14 == score_frame(1, 9, [4, None])
+
+def test_strike_gutter_6():
+    assert 16 == score_frame(1, 9, [None, 6])
+
+def test_strike_2_6():
+    assert 18 == score_frame(1, 9, [2, 6])
