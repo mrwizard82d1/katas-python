@@ -11,3 +11,6 @@ def test_score_7_and_gutter():
 
 def test_score_gutter_and_3():
     assert 3 == score_frame(3, None)
+
+def test_open_fram():
+    assert 7 == score_frame(4, 3)

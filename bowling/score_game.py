@@ -7,6 +7,8 @@ def score_frame(first_roll, second_roll):
             score = first_roll
         case None, second_roll:
             score = second_roll
+        case first_roll, second_roll:
+            score = first_roll + second_roll
         case _, _:
-            raise ValueError(f"Expected frame: roll 1 %{first_roll} and roll 2 %{second_roll}")
+            raise ValueError(f"Expected frame: roll 1 ({first_roll}) and roll 2 ({second_roll})")
     return score
